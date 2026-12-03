@@ -1,0 +1,22 @@
+# Kebergantungan
+node_modules/
+
+# Hasil build (GitHub Actions akan bina semula secara automatik)
+dist/
+
+# Fail sistem & editor
+.DS_Store
+desktop.ini
+Thumbs.db
+*.local
+.vscode/*
+!.vscode/extensions.json
+
+# Log & fail sementara
+*.log
+npm-debug.log*
+
+# Fail persekitaran (jangan muat naik kunci/rahsia)
+.env
+.env.*
+!.env.example
